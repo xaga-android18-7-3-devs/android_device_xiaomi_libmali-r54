@@ -17,6 +17,7 @@ namespace_imports = [
     'device/xiaomi/libmali-r54',
     'device/xiaomi/mt6895-common',
     'vendor/xiaomi/mt6895-common',
+    'vendor/xiaomi/xaga',
     'hardware/mediatek',
     'hardware/xiaomi',
 ]

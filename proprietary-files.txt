@@ -31,6 +31,9 @@ vendor/lib64/mt6895/libarm_mali_config_sysprops.so
 vendor/lib64/mt6895/libarm_egl_properties_sysprop.so
 vendor/lib64/mt6895/libarm_gralloc_properties_sysprop.so
 
+# --- ArcSoft MFSR built with Mali Valhall r54 OpenCL program binaries ---
+vendor/lib64/libarcsoft_mf_superresolution.so
+
 # --- 32-bit driver + MEOW wrappers -------------------------------------
 vendor/lib/egl/mt6895/libGLES_mali.so;SYMLINK=vendor/lib/egl/libGLES_mali.so
 vendor/lib/egl/libGLES_meow.so
